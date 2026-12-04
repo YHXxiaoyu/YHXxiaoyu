@@ -24,7 +24,7 @@
 
 - 把个人主页部署到阿里云 ECS（Nginx 静态站），持续打磨线上体验：http://8.136.147.158
 - 系统学习分布式系统与 AI 应用工程化，补齐部署、日志与可观测性
-- 持续打磨 shiwei-ai-platform 与 langgraph-insurance-agent 的工程细节、文档与可观测性
+- 持续打磨 shiwei-ai-platform 与 langgraph-insurance-agent 的业务闭环与文档
 
 ## 🛠 Tech Stack
 
